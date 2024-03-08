@@ -1,5 +1,3 @@
-## Capítulo 3: Estrutura de Diretórios do Laravel
-
 A estrutura de diretórios do Laravel é projetada para ser intuitiva e flexível, facilitando a organização do seu código de maneira lógica e eficiente. Vamos dar uma olhada nas principais pastas e arquivos que você encontrará em um projeto Laravel padrão.
 
 `/app`
