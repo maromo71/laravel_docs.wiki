@@ -1,5 +1,3 @@
-## Capítulo 2: Instalação do Laravel e Configuração do Ambiente de Desenvolvimento
-
 Antes de começarmos a desenvolver com Laravel, precisamos configurar nosso ambiente de desenvolvimento. Este capítulo guiará você através do processo de instalação do Laravel e da configuração do Laravel Sail, que é uma ferramenta simples para gerenciar o ambiente de desenvolvimento Docker do Laravel.
 
 ## Pré-requisitos
