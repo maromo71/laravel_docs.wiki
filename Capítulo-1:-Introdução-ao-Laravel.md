@@ -1,7 +1,6 @@
 # Tutorial Laravel 10
-## Capítulo 1: Introdução ao Laravel
 
-### Bem-vindo ao Laravel!
+## Bem-vindo ao Laravel!
 
 O Laravel é um framework PHP para o desenvolvimento web que é elegante e expressivo. Ele simplifica várias tarefas usadas na maioria dos projetos web, como autenticação, roteamento, sessões e caching, permitindo que os desenvolvedores se concentrem no desenvolvimento dos aspectos únicos de seus aplicativos. O Laravel é conhecido por sua sintaxe limpa e funcionalidades robustas.
 
